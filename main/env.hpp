@@ -1,0 +1,1 @@
+#define SERVER "xxx.xxx.xxx.xxx" //Insert your server IP address
